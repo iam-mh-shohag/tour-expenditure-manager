@@ -12,17 +12,17 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    href: "#",
+    href: "https://www.instagram.com/m_h_shohag",
     icon: <FaInstagram />,
   },
   {
     name: "X",
-    href: "https://x.com/shohagmdhossain",
+    href: "https://x.com/iam_mh_shohag",
     icon: <FaXTwitter />,
   },
   {
     name: "Github",
-    href: "https://github.com/mhshohag911",
+    href: "https://github.com/iam-mh-shohag",
     icon: <FaGithub />,
   },
 ];
